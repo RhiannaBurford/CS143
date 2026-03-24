@@ -1,0 +1,9 @@
+GIVEN A IMPLIES B
+GIVEN NOT B
+DERIVE NOT A
+ASSUME A
+    APPLY IMP_ELIM A, A IMPLIES B        # yield B from lines 1, 4
+    APPLY NOT_ELIM B, NOT B              # yield ⊥ from lines 2, 5
+END
+APPLY NOT_INTRO A, A                     # yield ¬A from lines 4-7
+CONCLUDE
